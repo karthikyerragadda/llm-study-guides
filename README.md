@@ -1,6 +1,12 @@
 # LLM Study Guides
 
-A beginner's course on large language models in eight self-contained, interactive HTML pages. Open `index.html` in any browser to start.
+**[▶ Open the live site](https://karthikyerragadda.github.io/llm-study-guides/)**
+
+![HTML](https://img.shields.io/badge/HTML-no%20build%20step-8B6F47?logo=html5&logoColor=white)
+![Guides](https://img.shields.io/badge/guides-8-C4A484)
+![License](https://img.shields.io/badge/license-MIT-6B5B4B)
+
+A beginner's course on large language models in eight self-contained, interactive HTML pages. Read it online at the link above, or open `index.html` in any browser.
 
 | Part | File | Topic |
 |---|---|---|
